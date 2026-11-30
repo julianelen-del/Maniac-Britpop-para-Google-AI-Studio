@@ -1,0 +1,15 @@
+Britpop Mansion T0 Starter v0.1
+Generated: 2026-11-02
+
+Purpose:
+Reproducible implementation-design bootstrap. No gameplay.
+
+Expected contents:
+- Godot project file and empty bootstrap scene
+- Git hygiene files
+- Environment and naming decisions
+- Beginner Git/GitHub instructions
+- Installation and export checklist
+- First executable test plan
+- GUT installation gate
+- Static structure verifier

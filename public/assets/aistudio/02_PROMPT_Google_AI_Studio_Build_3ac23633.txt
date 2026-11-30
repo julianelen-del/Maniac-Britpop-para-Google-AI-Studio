@@ -1,0 +1,85 @@
+MODO: GOOGLE AI STUDIO BUILD
+
+Quiero que construyas una prueba de viabilidad funcional de Britpop Mansion. Antes de generar nada, leé completamente los archivos adjuntos, en especial:
+
+- 01_Britpop_Mansion_Contexto_Maestro_Build.md
+- 03_Requisitos_y_Criterios_de_Aceptacion.md
+- 04_Cronograma_y_Plan_de_Trabajo.md
+- 05_Estado_Tecnico_y_Arquitectura.md
+- 06_Gobierno_Regla_A_y_Protocolo.md
+
+También voy a adjuntar, si el tamaño lo permite, un ZIP del repositorio Godot en el commit 664f998. Ese repositorio es referencia funcional y respaldo; no estás obligado a usar Godot si Build puede producir una solución mejor, pero debés preservar sus garantías.
+
+OBJETIVO
+
+Construí una prueba funcional pequeña, no el juego completo. Debe demostrar que Build puede acelerar de manera material el proyecto y reducir mi trabajo manual sin perder calidad, control del código, persistencia ni capacidad de exportación.
+
+ALCANCE OBLIGATORIO DE LA PRIMERA BUILD
+
+1. Dos habitaciones grises claramente diferenciadas.
+2. Dos protagonistas provisionales visibles.
+3. Cada protagonista puede permanecer en una habitación diferente.
+4. Cambio de personaje sin teletransporte.
+5. Movimiento point-and-click dentro de límites válidos.
+6. Un objeto visible y recogible.
+7. Inventario visible por personaje.
+8. Posibilidad de reunir personajes y transferir el objeto.
+9. Cambio entre habitaciones.
+10. Estado coherente durante la sesión.
+11. Panel de depuración con protagonista activo, habitación e inventarios.
+12. Código fuente completo y descargable.
+13. Instrucciones para ejecutar y exportar fuera de AI Studio.
+
+SI ES REALISTA EN EL MISMO BLOQUE, AÑADÍ
+
+- guardado y carga;
+- validación del archivo;
+- recuperación simple frente a corrupción.
+
+NO HAGAS TODAVÍA
+
+- arte final;
+- música final;
+- historia completa;
+- seis protagonistas completos;
+- editor propio;
+- generación masiva de contenido;
+- motor universal;
+- servicios pagos o secretos sin avisar.
+
+REGLAS DE CALIDAD
+
+- Una única fuente de verdad para el estado.
+- Las escenas y la UI no son autoridad persistente.
+- Un objeto no puede pertenecer a dos lugares a la vez.
+- Las operaciones múltiples cambian todo o no cambian nada.
+- No repitas consecuencias al cargar.
+- El cambio de personaje conserva ubicación e inventario.
+- Los errores deben ser visibles, no silenciosos.
+- No ocultes limitaciones.
+
+ANTES DE CONSTRUIR
+
+Respondé brevemente:
+
+1. tecnología elegida;
+2. arquitectura del estado;
+3. forma de exportación;
+4. dependencias de Google;
+5. límites y costos previsibles;
+6. plan de construcción en etapas;
+7. archivos que vas a crear.
+
+Luego empezá a construir la primera versión funcional. No te quedes sólo en un plan ni en una maqueta estática.
+
+Al terminar, entregá:
+
+- preview funcional;
+- código descargable;
+- instrucciones;
+- tests o checklist reproducible;
+- limitaciones;
+- estimación para llegar al MVP técnico completo;
+- propuesta de siguiente iteración.
+
+No cambies el alcance narrativo ni inventes nombres, personajes o lore no definidos. Usá IDs y placeholders técnicos cuando falten datos.

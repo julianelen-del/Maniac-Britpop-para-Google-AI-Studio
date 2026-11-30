@@ -1,0 +1,4 @@
+{
+  "name": "Britpop Mansion T0",
+  "description": "Technical MVP prototype ported from Godot 4.7 GDScript to React/TypeScript: Greybox Room A point-and-click movement & pickup, authoritative inventory, atomic state transactions, and SHA-256 transactional save/recovery."
+}

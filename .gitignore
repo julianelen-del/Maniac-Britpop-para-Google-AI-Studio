@@ -1,0 +1,22 @@
+# Godot generated data
+.godot/
+.import/
+
+# Exported builds and generated artifacts
+builds/
+exports/
+*.log
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+
+# Local save fixtures / runtime data
+user_data/

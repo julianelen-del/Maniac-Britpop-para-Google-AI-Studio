@@ -1,0 +1,30 @@
+CHECKLIST DE CARGA EN GOOGLE AI STUDIO BUILD
+
+OBLIGATORIO
+1. Subir 01_Britpop_Mansion_Contexto_Maestro_Build.md.
+2. Subir 02_PROMPT_Google_AI_Studio_Build.txt o pegar su contenido.
+3. Subir 03_Requisitos_y_Criterios_de_Aceptacion.md.
+4. Subir 04_Cronograma_y_Plan_de_Trabajo.md.
+5. Subir 05_Estado_Tecnico_y_Arquitectura.md.
+6. Subir 06_Gobierno_Regla_A_y_Protocolo.md.
+
+MUY RECOMENDADO
+7. Descargar desde GitHub un ZIP del repositorio privado en el commit 664f998 y adjuntarlo.
+8. Si Build no admite el ZIP, subir al menos README, CHANGELOG, project.godot, core/, scenes/, tests/ y docs/decisions/.
+
+NO SUBIR
+- .godot/
+- builds antiguas
+- EXE/PCK salvo que AI Studio los pida
+- carpeta de recuperación
+- archivos fixed obsoletos
+- capturas históricas irrelevantes
+
+VERIFICAR LA PRIMERA RESPUESTA
+- declara tecnología;
+- explica exportación;
+- identifica dependencias;
+- no inventa lore;
+- no intenta construir todo el juego;
+- propone archivos y etapas;
+- empieza una aplicación funcional, no sólo un plan.
